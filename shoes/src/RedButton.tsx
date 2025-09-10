@@ -1,9 +1,15 @@
 
 
-const RedButton = () =>   {
+
+
+type Msg = {
+    message: () => void;
+};
+
+const RedButton = ({message}: Msg) =>   {
     return (
         <>
-            <button style={{"backgroundColor":"red"}}>
+            <button onClick={message} style={{"backgroundColor":"red"}}>
                 Click
             </button>
         </>
